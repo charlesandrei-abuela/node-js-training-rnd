@@ -30,8 +30,9 @@
 That is about 4 hours of reading and practice, leaving around 2 hours for the lab. Two hours is
 tight for 20+ queries, so skim what you already know and reach the keyboard early.
 
-**Before you read:** install the `sqlite3` CLI or DB Browser for SQLite (the `tasks.md` Setup step).
-Everything below is meant to be typed into one of them.
+**Before you read:** install the `sqlite3` CLI or DB Browser for SQLite (the `tasks.md` Setup step)
+and have your M05 write-up on hand, since this schema replaces its in-memory store. Everything below is
+meant to be typed into one of the SQLite tools.
 
 **Learning outcomes.** After this module you can:
 
